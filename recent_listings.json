@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "6737437",
+    "title": "Apartment 1, 92 Rathmines Road Lower, Rathmines, Dublin 6",
+    "price": "€1,450 per month",
+    "url": "https://www.daft.ie/for-rent/apartment-1-92-rathmines-road-lower-rathmines-dublin-6/6737437"
+  },
+  {
+    "id": "6736936",
+    "title": "Flat 8, 57 Rathmines Road Upper, Rathgar, Dublin 6",
+    "price": "€1,400 per month",
+    "url": "https://www.daft.ie/for-rent/flat-8-57-rathmines-road-upper-rathgar-dublin-6/6736936"
+  },
+  {
+    "id": "6736651",
+    "title": "Mont Leinster, Harold's Cross, Dublin 6",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/mont-leinster-harolds-cross-dublin-6/6736651"
+  },
+  {
+    "id": "6735903",
+    "title": "Flat 3, 168 Rathmines Road Lower, Rathmines, Dublin 6",
+    "price": "€1,400 per month",
+    "url": "https://www.daft.ie/for-rent/flat-3-168-rathmines-road-lower-rathmines-dublin-6/6735903"
+  },
+  {
+    "id": "6735528",
+    "title": "Viking's House Kenilworth Park, Harold's Cross, Dublin 6w",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/vikings-house-kenilworth-park-harolds-cross-dublin-6w/6735528"
+  },
+  {
+    "id": "6731896",
+    "title": "Apartment 9 , 70 Grove Park, Rathmines, Dublin 6",
+    "price": "€1,450 per month",
+    "url": "https://www.daft.ie/for-rent/apartment-9-70-grove-park-rathmines-dublin-6/6731896"
+  },
+  {
+    "id": "6730269",
+    "title": "Apartment 4b, 110 Seville Place, Dublin 1, Dublin 6",
+    "price": "€1,450 per month",
+    "url": "https://www.daft.ie/for-rent/apartment-4b-110-seville-place-dublin-1-dublin-6/6730269"
+  }
+]
