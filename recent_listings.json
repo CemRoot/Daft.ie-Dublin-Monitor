@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "6748062",
+    "title": "Flat 14, 60 Belgrave Square North, Rathmines, Dublin 6",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/flat-14-60-belgrave-square-north-rathmines-dublin-6/6748062"
+  },
+  {
+    "id": "6747052",
+    "title": "Apartment 3, 86 Grove Park, Rathmines, Dublin 6",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/apartment-3-86-grove-park-rathmines-dublin-6/6747052"
+  },
+  {
+    "id": "6746257",
+    "title": "Orwell Road, Templeogue, Dublin 6w",
+    "price": "€310 per week",
+    "url": "https://www.daft.ie/for-rent/orwell-road-templeogue-dublin-6w/6746257"
+  },
+  {
+    "id": "6745742",
+    "title": "Richmond Hill, Dublin 6, Rathmines, Dublin 6",
+    "price": "€1,425 per month",
+    "url": "https://www.daft.ie/for-rent/richmond-hill-dublin-6-rathmines-dublin-6/6745742"
+  },
+  {
+    "id": "6745398",
+    "title": "Grove Park, Rathmines, Dublin 6",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/grove-park-rathmines-dublin-6/6745398"
+  },
+  {
+    "id": "6744753",
+    "title": "Rathmines Road Lower, Rathmines, Dublin 6",
+    "price": "€1,500 per month",
+    "url": "https://www.daft.ie/for-rent/rathmines-road-lower-rathmines-dublin-6/6744753"
+  },
+  {
+    "id": "6744354",
+    "title": "Grove Park, Rathmines, Dublin 6",
+    "price": "€1,375 per month",
+    "url": "https://www.daft.ie/for-rent/grove-park-rathmines-dublin-6/6744354"
+  },
+  {
+    "id": "6743789",
+    "title": "Flat 3 , 57 Grosvenor Square, Harold's Cross, Dublin 6",
+    "price": "€1,370 per month",
+    "url": "https://www.daft.ie/for-rent/flat-3-57-grosvenor-square-harolds-cross-dublin-6/6743789"
+  }
+]
